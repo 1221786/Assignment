@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Button color (Navy blue) -->
+    <color name="button_color">#E91E63</color>
+
+    <!-- Background color (Gray) -->
+    <color name="background_color">#D5C0C0</color>
+
+    <!-- Text color (White) -->
+    <color name="text_color">#893B58</color>
+
+    <!-- White -->
+    <color name="white">#FFFFFFFF</color>
+</resources>

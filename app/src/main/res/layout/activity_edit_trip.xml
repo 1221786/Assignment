@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:ignore="ExtraText"
+    android:background="#D5C0C0">>
+
+    <!-- ImageView for Trip Image -->
+    <ImageView
+        android:id="@+id/tripImageView"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:layout_marginBottom="16dp"
+        android:src="@drawable/logo_trip"
+        android:scaleType="centerCrop"
+        android:contentDescription="Trip Image"/>
+
+    <!-- Trip From and To -->
+    <EditText
+        android:id="@+id/fromEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="From"
+        android:inputType="text"
+        android:textColor="@color/text_color"/>
+
+    <EditText
+        android:id="@+id/toEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="To"
+        android:inputType="text"
+        android:textColor="@color/text_color"/>
+
+    <!-- Date Inputs -->
+    <EditText
+        android:id="@+id/dayEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Day"
+        android:inputType="number"
+        android:textColor="@color/text_color"/>
+
+    <EditText
+        android:id="@+id/monthEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Month"
+        android:inputType="number"
+        android:textColor="@color/text_color"/>
+
+    <EditText
+        android:id="@+id/yearEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Year"
+        android:inputType="number"
+        android:textColor="@color/text_color"/>
+
+    <!-- Time Inputs -->
+    <EditText
+        android:id="@+id/hourEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Hour"
+        android:inputType="number"
+        android:textColor="@color/text_color"/>
+
+    <EditText
+        android:id="@+id/minuteEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Minute"
+        android:inputType="number"
+        android:textColor="@color/text_color"/>
+
+    <!-- Transportation Options -->
+    <CheckBox
+        android:id="@+id/planeCheckBox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Plane"
+        android:textColor="@color/text_color"/>
+
+    <CheckBox
+        android:id="@+id/busCheckBox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bus"
+        android:textColor="@color/text_color"/>
+
+    <CheckBox
+        android:id="@+id/carCheckBox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Car"
+        android:textColor="@color/text_color"/>
+
+    <!-- Trip Type -->
+    <CheckBox
+        android:id="@+id/tourismCheckBox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tourism"
+        android:textColor="@color/text_color"/>
+
+    <CheckBox
+        android:id="@+id/businessCheckBox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Business"
+        android:textColor="@color/text_color"/>
+
+    <!-- Save Button -->
+
+
+
+    <Button
+        android:id="@+id/saveButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="8dp"
+        android:layout_weight="0"
+        android:backgroundTint="#E91E63"
+        android:text="Save"
+        android:textColor="#FFFFFF"
+        android:textSize="16dp" />
+
+</LinearLayout>
+
+

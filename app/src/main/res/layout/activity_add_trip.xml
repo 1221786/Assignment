@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#D5C0C0">
+
+    <!-- Title "Add Trip" -->
+    <TextView
+        android:id="@+id/titleTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Add Trip"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_gravity="center"
+        android:layout_marginBottom="16dp"
+        android:textColor="@color/text_color" />
+
+    <!-- From country -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="From"
+        android:textSize="16sp"
+        android:layout_marginTop="8dp"
+        android:textColor="@color/text_color"/>
+
+    <Spinner
+        android:id="@+id/fromSpinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <!-- To country -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="To"
+        android:textSize="16sp"
+        android:layout_marginTop="8dp"
+        android:textColor="@color/text_color"/>
+
+    <Spinner
+        android:id="@+id/toSpinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <!-- Date Picker -->
+    <TextView
+        android:id="@+id/dateLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select Date"
+        android:textSize="16sp"
+        android:layout_marginTop="8dp"
+        android:textColor="@color/text_color"/>
+
+
+
+    <Button
+        android:id="@+id/selectDateButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="8dp"
+        android:layout_weight="0"
+        android:backgroundTint="#E91E63"
+        android:text="Select Date"
+        android:textColor="#FFFFFF"
+        android:textSize="16dp" />
+    <!-- Time Picker -->
+    <TextView
+        android:id="@+id/timeLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select Time"
+        android:textSize="16sp"
+        android:layout_marginTop="8dp"
+        android:textColor="@color/text_color"/>
+
+
+
+    <Button
+        android:id="@+id/selectTimeButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="8dp"
+        android:layout_weight="0"
+        android:backgroundTint="#E91E63"
+        android:text="Select Date"
+        android:textColor="#FFFFFF"
+        android:textSize="16dp" />
+    <!-- Transport checkboxes -->
+    <CheckBox
+        android:id="@+id/planeCheckBox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Plane"
+        android:textColor="@color/text_color"/>
+
+    <CheckBox
+        android:id="@+id/busCheckBox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bus"
+        android:textColor="@color/text_color"/>
+
+    <CheckBox
+        android:id="@+id/carCheckBox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Car"
+        android:textColor="@color/text_color"/>
+
+    <!-- Trip type (e.g., tourism or business) -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Trip Type"
+        android:textSize="16sp"
+        android:layout_marginTop="8dp"
+        android:textColor="@color/text_color"/>
+
+    <Spinner
+        android:id="@+id/tripTypeSpinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <!-- Save button -->
+
+    <Button
+        android:id="@+id/saveButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="8dp"
+        android:layout_weight="0"
+        android:backgroundTint="#E91E63"
+        android:text="Add"
+        android:textColor="#FFFFFF"
+        android:textSize="16dp" />
+</LinearLayout>
+
+
